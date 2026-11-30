@@ -3,7 +3,7 @@
 [Author 1 Name], [Author 2 Name], [Author 3 Name], [Author 4 Name]
 *ENGR 321: Human Factors Engineering, [Department], [University]* · *Instructor: [Name]*
 
-> **Generated file — do not edit `report/REPORT.md` by hand.** Edit `report/template.md`; the report rebuilds from the data on every push. Numbers in this version: 4 participants, 8 flights, built 2026-11-30 02:07 UTC from commit `2ac2acb`.
+> **Generated file — do not edit `report/REPORT.md` by hand.** Edit `report/template.md`; the report rebuilds from the data on every push. Numbers in this version: 4 participants, 8 flights, built 2026-11-30 02:09 UTC from commit `f5f63f8`.
 
 **_Abstract_—This study compared two drone delivery dashboards, Nimbus Express and AeroDash, to see how each one's design affects how quickly operators notice and act on alerts, how well they fly, and how stressed and loaded they feel. In a within-subject study, 4 participants flew a simulated delivery route once with each dashboard while three alerts appeared on the dashboard only: low battery, a wind warning, and a status check. No measure differed significantly between the dashboards at α = .05. [TO COMPLETE: one sentence on the main design recommendation.]**
 
@@ -169,7 +169,7 @@ Each trial needs four files (summary, survey, events, telemetry).
 |:--------------|:-----------|:--------------|:--------------|:-------------|:-----------|
 | P001          | no         | Nimbus: 4/4   | AeroDash: 4/4 | yes          | no         |
 | P002          | yes        | AeroDash: 4/4 | Nimbus: 4/4   | yes          | yes        |
-| P003          | no         | Nimbus: 4/4   | AeroDash: 4/4 | no           | no         |
+| P003          | yes        | Nimbus: 4/4   | AeroDash: 4/4 | no           | no         |
 | P004          | yes        | AeroDash: 4/4 | Nimbus: 4/4   | no           | no         |
 
 ## ACKNOWLEDGMENT
