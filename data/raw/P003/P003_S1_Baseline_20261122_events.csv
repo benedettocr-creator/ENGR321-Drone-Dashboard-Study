@@ -1,0 +1,9 @@
+participant_id,session,dashboard,trial,epoch_ms,iso_time,trial_time_s,event,detail,x_m,z_m,alt_m,battery_pct,alert_area_px
+P003,S1,None,Baseline,1795392994717,2026-11-23T00:16:34.717Z,0.000,recording_start,screen;video/webm;codecs=vp9,0.00,0.00,0.00,100.0,
+P003,S1,None,Baseline,1795392994718,2026-11-23T00:16:34.718Z,0.000,recording_start,face;video/webm;codecs=vp9,0.00,0.00,0.00,100.0,
+P003,S1,None,Baseline,1795392994718,2026-11-23T00:16:34.718Z,0.000,sync_flash_start,white screen 1.0 s,0.00,0.00,0.00,100.0,
+P003,S1,None,Baseline,1795392995719,2026-11-23T00:16:35.719Z,0.000,baseline_start,180 s seated rest,0.00,0.00,0.00,100.0,
+P003,S1,None,Baseline,1795393175720,2026-11-23T00:19:35.720Z,180.000,baseline_end,completed,0.00,0.00,0.00,100.0,
+P003,S1,None,Baseline,1795393175720,2026-11-23T00:19:35.720Z,180.000,sync_flash_end,white screen 1.0 s,0.00,0.00,0.00,100.0,
+P003,S1,None,Baseline,1795393177239,2026-11-23T00:19:37.238Z,180.000,recording_stop,screen,0.00,0.00,0.00,100.0,
+P003,S1,None,Baseline,1795393177246,2026-11-23T00:19:37.245Z,180.000,recording_stop,face,0.00,0.00,0.00,100.0,
