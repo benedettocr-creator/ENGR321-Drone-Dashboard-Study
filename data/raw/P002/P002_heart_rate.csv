@@ -1,0 +1,4 @@
+participant_id,window,mean_hr_bpm,n_samples,start_utc,end_utc,source
+P002,baseline,84.0,,,,typed_in
+P002,Nimbus,84.0,,,,typed_in
+P002,AeroDash,83.0,,,,typed_in

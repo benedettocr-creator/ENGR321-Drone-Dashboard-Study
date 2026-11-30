@@ -1,0 +1,12 @@
+participant_id,session,dashboard,trial,epoch_ms,iso_time,trial_time_s,event,detail,x_m,z_m,alt_m,battery_pct,alert_area_px
+P002,S1,AeroDash,Practice,1796001449040,2026-11-30T01:17:29.040Z,0.000,recording_start,screen;video/webm;codecs=vp9,0.00,0.00,0.00,100.0,
+P002,S1,AeroDash,Practice,1796001449041,2026-11-30T01:17:29.040Z,0.000,recording_start,face;video/webm;codecs=vp9,0.00,0.00,0.00,100.0,
+P002,S1,AeroDash,Practice,1796001449041,2026-11-30T01:17:29.040Z,0.000,sync_flash_start,white screen 1.0 s,0.00,0.00,0.00,100.0,
+P002,S1,AeroDash,Practice,1796001453563,2026-11-30T01:17:33.562Z,0.000,trial_start,group=ENGR 321 classmate;route=P;order=;planned_s=;wind_fires_when_above_31m;gates=6,0.00,0.00,0.00,100.0,
+P002,S1,AeroDash,Practice,1796001464297,2026-11-30T01:17:44.296Z,10.733,gate_passed,gate_1,0.79,-104.92,9.56,99.1,
+P002,S1,AeroDash,Practice,1796001482181,2026-11-30T01:18:02.181Z,28.618,gate_passed,gate_2,0.91,-295.19,20.62,97.7,
+P002,S1,AeroDash,Practice,1796001488215,2026-11-30T01:18:08.214Z,34.651,gate_passed,gate_3,7.37,-359.29,14.96,97.2,
+P002,S1,AeroDash,Practice,1796001633568,2026-11-30T01:20:33.568Z,180.005,trial_end,time_limit,-1.24,-254.13,30.99,85.6,
+P002,S1,AeroDash,Practice,1796001633569,2026-11-30T01:20:33.568Z,180.005,sync_flash_end,white screen 1.0 s,-1.24,-254.13,30.99,85.6,
+P002,S1,AeroDash,Practice,1796001635091,2026-11-30T01:20:35.091Z,180.005,recording_stop,screen,-1.24,-254.13,30.99,85.6,
+P002,S1,AeroDash,Practice,1796001635097,2026-11-30T01:20:35.096Z,180.005,recording_stop,face,-1.24,-254.13,30.99,85.6,

@@ -1,0 +1,2 @@
+ParticipantID,Session,Group,Dashboard,Trial,Route,EventOrder,EndReason,TaskTime_s,Delivered_YN,LowBatt_AckRT_s,LowBatt_TimeToCharge_s,Wind_AckRT_s,Wind_TimeToDescend_s,Status_AckRT_s,Status_AnswerRT_s,Status_Answer,LowBatt_Onset_s,Wind_Onset_s,Status_Onset_s,GatesTotal,GatesPassed,GatesMissed,MissedAlerts,Collisions,MeanPathDeviation_m,FinalBattery_pct,Date,ScreenVideo,FaceVideo
+P002,S1,ENGR 321 classmate,AeroDash,Practice,P,,time_limit,180.0,N,,,,,,,,,,,6,3,3,0,0,6.9,86,20261129,P002_S1_AeroDash_Practice_20261129_screen.webm,P002_S1_AeroDash_Practice_20261129_face.webm
