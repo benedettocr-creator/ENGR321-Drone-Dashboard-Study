@@ -3,9 +3,9 @@
 [Author 1 Name], [Author 2 Name], [Author 3 Name], [Author 4 Name]
 *ENGR 321: Human Factors Engineering, [Department], [University]* · *Instructor: [Name]*
 
-> **Generated file — do not edit `report/REPORT.md` by hand.** Edit `report/template.md`; the report rebuilds from the data on every push. Numbers in this version: 3 participants, 6 flights, built 2026-11-23 01:43 UTC from commit `b713409`.
+> **Generated file — do not edit `report/REPORT.md` by hand.** Edit `report/template.md`; the report rebuilds from the data on every push. Numbers in this version: 4 participants, 8 flights, built 2026-11-30 02:07 UTC from commit `2ac2acb`.
 
-**_Abstract_—This study compared two drone delivery dashboards, Nimbus Express and AeroDash, to see how each one's design affects how quickly operators notice and act on alerts, how well they fly, and how stressed and loaded they feel. In a within-subject study, 3 participants flew a simulated delivery route once with each dashboard while three alerts appeared on the dashboard only: low battery, a wind warning, and a status check. No measure differed significantly between the dashboards at α = .05. [TO COMPLETE: one sentence on the main design recommendation.]**
+**_Abstract_—This study compared two drone delivery dashboards, Nimbus Express and AeroDash, to see how each one's design affects how quickly operators notice and act on alerts, how well they fly, and how stressed and loaded they feel. In a within-subject study, 4 participants flew a simulated delivery route once with each dashboard while three alerts appeared on the dashboard only: low battery, a wind warning, and a status check. No measure differed significantly between the dashboards at α = .05. [TO COMPLETE: one sentence on the main design recommendation.]**
 
 **_Index Terms_—drone delivery, dashboard design, human factors, alert response, mental workload, heart rate, usability.**
 
@@ -37,7 +37,7 @@ Within-subject: every participant flew once with each dashboard. The independent
 
 ### B. Participants
 
-3 participants took part (2 Other major, 1 ENGR 321 classmate). [TO COMPLETE: recruitment, age range, controller experience.] Each was identified only by a coded ID (P001, P002, …) and signed a consent form (Appendix A).
+4 participants took part (2 ENGR 321 classmate, 2 Other major). [TO COMPLETE: recruitment, age range, controller experience.] Each was identified only by a coded ID (P001, P002, …) and signed a consent form (Appendix A).
 
 ### C. Apparatus
 
@@ -84,33 +84,35 @@ Each measure was compared between dashboards with a two-tailed paired t-test (α
 
 ## IV. RESULTS
 
-3 participants completed 6 trials (sessions Nov 18 to Nov 22, 2026). Data completeness is in Appendix B.
+4 participants completed 8 trials (sessions Nov 18 to Nov 29, 2026). Data completeness is in Appendix B.
 
 ### A. Dashboard Comparison
 
 **TABLE I.** Paired Comparison, Nimbus Express vs. AeroDash, Mean (SD)
 
-| Measure                                            | n   | Nimbus Express   | AeroDash       | Diff   | t(df)     | p    | d_z   |
-|:---------------------------------------------------|:----|:-----------------|:---------------|:-------|:----------|:-----|:------|
-| Wind time to descend (s, lower is better)          | 1   | 5.17 (—)         | 7.13 (—)       | -1.96  | —         | —    | —     |
-| Missed alerts (count, lower is better)             | 3   | 2.67 (0.58)      | 2.33 (1.15)    | 0.33   | 0.38 (2)  | .742 | 0.22  |
-| Gates passed (of 15) (count, higher is better)     | 3   | 11.00 (6.93)     | 8.00 (1.00)    | 3.00   | 0.74 (2)  | .535 | 0.43  |
-| Collisions (count, lower is better)                | 3   | 0.00 (0.00)      | 0.00 (0.00)    | 0.00   | —         | —    | —     |
-| Path deviation (m, lower is better)                | 3   | 33.80 (53.27)    | 4.30 (2.89)    | 29.50  | 0.99 (2)  | .425 | 0.57  |
-| Task time (s, lower is better)                     | 3   | 207.73 (29.70)   | 151.23 (37.29) | 56.50  | 1.55 (2)  | .262 | 0.89  |
-| Heart rate change from rest (bpm, lower is better) | 1   | 6.00 (—)         | 4.00 (—)       | 2.00   | —         | —    | —     |
-| NASA-TLX (raw) (0-100, lower is better)            | 3   | 29.16 (28.43)    | 39.17 (18.03)  | -10.01 | -1.67 (2) | .238 | -0.96 |
-| SUS score (0-100, higher is better)                | 3   | 62.50 (13.92)    | 68.33 (13.77)  | -5.83  | -2.65 (2) | .118 | -1.53 |
+| Measure                                            | n   | Nimbus Express   | AeroDash        | Diff   | t(df)     | p    | d_z   |
+|:---------------------------------------------------|:----|:-----------------|:----------------|:-------|:----------|:-----|:------|
+| Low-battery time to charge (s, lower is better)    | 1   | 22.46 (—)        | 36.04 (—)       | -13.58 | —         | —    | —     |
+| Wind time to descend (s, lower is better)          | 2   | 4.63 (0.76)      | 11.83 (6.65)    | -7.21  | -1.37 (1) | .401 | -0.97 |
+| Missed alerts (count, lower is better)             | 4   | 2.75 (0.50)      | 2.50 (1.00)     | 0.25   | 0.40 (3)  | .718 | 0.20  |
+| Gates passed (of 15) (count, higher is better)     | 4   | 11.50 (5.74)     | 6.50 (3.11)     | 5.00   | 1.43 (3)  | .247 | 0.72  |
+| Collisions (count, lower is better)                | 4   | 0.00 (0.00)      | 0.00 (0.00)     | 0.00   | —         | —    | —     |
+| Path deviation (m, lower is better)                | 4   | 40.25 (45.36)    | 24.08 (39.62)   | 16.17  | 0.65 (3)  | .562 | 0.33  |
+| Task time (s, lower is better)                     | 4   | 271.55 (129.92)  | 217.27 (135.55) | 54.28  | 2.09 (3)  | .128 | 1.05  |
+| Heart rate change from rest (bpm, lower is better) | 2   | 3.00 (4.24)      | 1.50 (3.54)     | 1.50   | 3.00 (1)  | .205 | 2.12  |
+| NASA-TLX (raw) (0-100, lower is better)            | 4   | 31.87 (23.84)    | 41.25 (15.30)   | -9.38  | -2.18 (3) | .117 | -1.09 |
+| SUS score (0-100, higher is better)                | 4   | 63.12 (11.43)    | 67.50 (11.37)   | -4.38  | -2.05 (3) | .133 | -1.02 |
 
-- **Wind time to descend:** not enough paired data for a test yet (n = 1).
-- **Missed alerts** did not differ significantly (Nimbus Express 2.67 vs. AeroDash 2.33; t(2) = 0.38, p = .742, d_z = 0.22).
-- **Gates passed (of 15)** did not differ significantly (Nimbus Express 11.00 vs. AeroDash 8.00; t(2) = 0.74, p = .535, d_z = 0.43).
-- **Collisions:** not enough paired data for a test yet (n = 3).
-- **Path deviation** did not differ significantly (Nimbus Express 33.80 m vs. AeroDash 4.30 m; t(2) = 0.99, p = .425, d_z = 0.57).
-- **Task time** did not differ significantly (Nimbus Express 207.73 s vs. AeroDash 151.23 s; t(2) = 1.55, p = .262, d_z = 0.89).
-- **Heart rate change from rest:** not enough paired data for a test yet (n = 1).
-- **NASA-TLX (raw)** did not differ significantly (Nimbus Express 29.16 vs. AeroDash 39.17; t(2) = -1.67, p = .238, d_z = -0.96).
-- **SUS score** did not differ significantly (Nimbus Express 62.50 vs. AeroDash 68.33; t(2) = -2.65, p = .118, d_z = -1.53).
+- **Low-battery time to charge:** not enough paired data for a test yet (n = 1).
+- **Wind time to descend** did not differ significantly (Nimbus Express 4.63 s vs. AeroDash 11.83 s; t(1) = -1.37, p = .401, d_z = -0.97).
+- **Missed alerts** did not differ significantly (Nimbus Express 2.75 vs. AeroDash 2.50; t(3) = 0.40, p = .718, d_z = 0.20).
+- **Gates passed (of 15)** did not differ significantly (Nimbus Express 11.50 vs. AeroDash 6.50; t(3) = 1.43, p = .247, d_z = 0.72).
+- **Collisions:** not enough paired data for a test yet (n = 4).
+- **Path deviation** did not differ significantly (Nimbus Express 40.25 m vs. AeroDash 24.08 m; t(3) = 0.65, p = .562, d_z = 0.33).
+- **Task time** did not differ significantly (Nimbus Express 271.55 s vs. AeroDash 217.27 s; t(3) = 2.09, p = .128, d_z = 1.05).
+- **Heart rate change from rest** did not differ significantly (Nimbus Express 3.00 bpm vs. AeroDash 1.50 bpm; t(1) = 3.00, p = .205, d_z = 2.12).
+- **NASA-TLX (raw)** did not differ significantly (Nimbus Express 31.87 vs. AeroDash 41.25; t(3) = -2.18, p = .117, d_z = -1.09).
+- **SUS score** did not differ significantly (Nimbus Express 63.12 vs. AeroDash 67.50; t(3) = -2.05, p = .133, d_z = -1.02).
 
 ![Fig. 1](figures/fig1_paired.png)
 
@@ -124,9 +126,9 @@ Each measure was compared between dashboards with a two-tailed paired t-test (α
 
 **TABLE II.** Trial 1 vs. Trial 2, Mean (SD)
 
-| Measure                        | n   | Trial 1        | Trial 2        | Diff   | t(df)     | p    | d_z   |
-|:-------------------------------|:----|:---------------|:---------------|:-------|:----------|:-----|:------|
-| Task time (s, lower is better) | 3   | 169.03 (38.89) | 189.93 (53.16) | -20.90 | -0.40 (2) | .727 | -0.23 |
+| Measure                        | n   | Trial 1         | Trial 2         | Diff   | t(df)     | p    | d_z   |
+|:-------------------------------|:----|:----------------|:----------------|:-------|:----------|:-----|:------|
+| Task time (s, lower is better) | 4   | 230.62 (127.21) | 258.20 (143.27) | -27.58 | -0.74 (3) | .515 | -0.37 |
 
 ### C. Participant Groups
 
@@ -134,8 +136,8 @@ Each measure was compared between dashboards with a two-tailed paired t-test (α
 
 | Group              | Dashboard      |   Flights |   Alert RT (s) |   Gates passed |   Collisions |   Path deviation (m) |   Task time (s) |
 |:-------------------|:---------------|----------:|---------------:|---------------:|-------------:|---------------------:|----------------:|
-| ENGR 321 classmate | AeroDash       |         1 |         nan    |            9   |            0 |                 1    |          134.9  |
-| ENGR 321 classmate | Nimbus Express |         1 |         nan    |           15   |            0 |                 2.3  |          198.3  |
+| ENGR 321 classmate | AeroDash       |         2 |         nan    |            5.5 |            0 |                42.2  |          275.15 |
+| ENGR 321 classmate | Nimbus Express |         2 |         nan    |           14   |            0 |                30.95 |          330.65 |
 | Other major        | AeroDash       |         2 |         nan    |            7.5 |            0 |                 5.95 |          159.4  |
 | Other major        | Nimbus Express |         2 |           2.28 |            9   |            0 |                49.55 |          212.45 |
 
@@ -145,7 +147,7 @@ Each measure was compared between dashboards with a two-tailed paired t-test (α
 
 ## VI. LIMITATIONS AND FUTURE WORK
 
-- **Small sample:** 3 participants limits statistical power.
+- **Small sample:** 4 participants limits statistical power.
 - **Practice effects:** counterbalancing, a practice flight, and a mirrored route reduce but may not remove them (Table II).
 - **Simulator:** a desktop simulator with a game controller is not a real operations console.
 - **Heart rate:** Apple Watch optical HR is sampled every few seconds and is affected by movement.
@@ -166,6 +168,7 @@ Each trial needs four files (summary, survey, events, telemetry).
 | Participant   | Baseline   | Trial1        | Trial2        | Heart rate   | Complete   |
 |:--------------|:-----------|:--------------|:--------------|:-------------|:-----------|
 | P001          | no         | Nimbus: 4/4   | AeroDash: 4/4 | yes          | no         |
+| P002          | yes        | AeroDash: 4/4 | Nimbus: 4/4   | yes          | yes        |
 | P003          | no         | Nimbus: 4/4   | AeroDash: 4/4 | no           | no         |
 | P004          | yes        | AeroDash: 4/4 | Nimbus: 4/4   | no           | no         |
 
