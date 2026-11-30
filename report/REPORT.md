@@ -3,7 +3,7 @@
 [Author 1 Name], [Author 2 Name], [Author 3 Name], [Author 4 Name]
 *ENGR 321: Human Factors Engineering, [Department], [University]* · *Instructor: [Name]*
 
-> **Generated file — do not edit `report/REPORT.md` by hand.** Edit `report/template.md`; the report rebuilds from the data on every push. Numbers in this version: 4 participants, 8 flights, built 2026-11-30 17:18 UTC from commit `e25a9b7`.
+> **Generated file — do not edit `report/REPORT.md` by hand.** Edit `report/template.md`; the report rebuilds from the data on every push. Numbers in this version: 4 participants, 8 flights, built 2026-11-30 17:20 UTC from commit `f9a68ce`.
 
 **_Abstract_—This study compared two drone delivery dashboards, Nimbus Express and AeroDash, to see how each one's design affects how quickly operators notice and act on alerts, how well they fly, and how stressed and loaded they feel. In a within-subject study, 4 participants flew a simulated delivery route once with each dashboard while three alerts appeared on the dashboard only: low battery, a wind warning, and a status check. No measure differed significantly between the dashboards at α = .05. [TO COMPLETE: one sentence on the main design recommendation.]**
 
@@ -99,7 +99,7 @@ Each measure was compared between dashboards with a two-tailed paired t-test (α
 | Collisions (count, lower is better)                | 4   | 0.00 (0.00)      | 0.00 (0.00)     | 0.00   | —         | —    | —     |
 | Path deviation (m, lower is better)                | 4   | 40.25 (45.36)    | 24.08 (39.62)   | 16.17  | 0.65 (3)  | .562 | 0.33  |
 | Task time (s, lower is better)                     | 4   | 271.55 (129.92)  | 217.27 (135.55) | 54.28  | 2.09 (3)  | .128 | 1.05  |
-| Heart rate change from rest (bpm, lower is better) | 2   | 3.00 (4.24)      | 1.50 (3.54)     | 1.50   | 3.00 (1)  | .205 | 2.12  |
+| Heart rate change from rest (bpm, lower is better) | 4   | 9.60 (8.01)      | 7.10 (6.92)     | 2.50   | 2.89 (3)  | .063 | 1.44  |
 | NASA-TLX (raw) (0-100, lower is better)            | 4   | 31.87 (23.84)    | 41.25 (15.30)   | -9.38  | -2.18 (3) | .117 | -1.09 |
 | SUS score (0-100, higher is better)                | 4   | 63.12 (11.43)    | 67.50 (11.37)   | -4.38  | -2.05 (3) | .133 | -1.02 |
 
@@ -110,7 +110,7 @@ Each measure was compared between dashboards with a two-tailed paired t-test (α
 - **Collisions:** not enough paired data for a test yet (n = 4).
 - **Path deviation** did not differ significantly (Nimbus Express 40.25 m vs. AeroDash 24.08 m; t(3) = 0.65, p = .562, d_z = 0.33).
 - **Task time** did not differ significantly (Nimbus Express 271.55 s vs. AeroDash 217.27 s; t(3) = 2.09, p = .128, d_z = 1.05).
-- **Heart rate change from rest** did not differ significantly (Nimbus Express 3.00 bpm vs. AeroDash 1.50 bpm; t(1) = 3.00, p = .205, d_z = 2.12).
+- **Heart rate change from rest** did not differ significantly (Nimbus Express 9.60 bpm vs. AeroDash 7.10 bpm; t(3) = 2.89, p = .063, d_z = 1.44).
 - **NASA-TLX (raw)** did not differ significantly (Nimbus Express 31.87 vs. AeroDash 41.25; t(3) = -2.18, p = .117, d_z = -1.09).
 - **SUS score** did not differ significantly (Nimbus Express 63.12 vs. AeroDash 67.50; t(3) = -2.05, p = .133, d_z = -1.02).
 
@@ -169,8 +169,8 @@ Each trial needs four files (summary, survey, events, telemetry).
 |:--------------|:-----------|:--------------|:--------------|:-------------|:-----------|
 | P001          | yes        | Nimbus: 4/4   | AeroDash: 4/4 | yes          | yes        |
 | P002          | yes        | AeroDash: 4/4 | Nimbus: 4/4   | yes          | yes        |
-| P003          | yes        | Nimbus: 4/4   | AeroDash: 4/4 | no           | no         |
-| P004          | yes        | AeroDash: 4/4 | Nimbus: 4/4   | no           | no         |
+| P003          | yes        | Nimbus: 4/4   | AeroDash: 4/4 | yes          | yes        |
+| P004          | yes        | AeroDash: 4/4 | Nimbus: 4/4   | yes          | yes        |
 
 ## ACKNOWLEDGMENT
 
